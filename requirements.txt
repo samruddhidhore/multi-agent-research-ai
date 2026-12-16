@@ -6,3 +6,6 @@ tavily-python
 streamlit
 pandas
 python-dotenv
+reportlab
+matplotlib
+pypdf

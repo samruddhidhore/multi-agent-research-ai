@@ -35,6 +35,20 @@ FALLBACK_GEMINI_MODELS = [
     "gemini-3.8-flash"
 ]
 
+# Academic paper & PDF layout defaults
+DEFAULT_AUTHORS = "ResearchMate Autonomous Research Collective"
+DEFAULT_AFFILIATION = "Center for Automated Scientific Synthesis & Literature Analytics"
+PDF_TARGET_MIN_PAGES = 5
+PDF_TARGET_MAX_PAGES = 6
+PDF_BODY_FONT_SIZE = 9.5  # Strictly within 9-10 pt range
+
+ARIAL_FONT_PATHS = {
+    "regular": r"C:\Windows\Fonts\arial.ttf",
+    "bold": r"C:\Windows\Fonts\arialbd.ttf",
+    "italic": r"C:\Windows\Fonts\ariali.ttf",
+    "bold_italic": r"C:\Windows\Fonts\arialbi.ttf",
+}
+
 
 def validate_environment() -> dict:
     """Validate that required API keys are configured."""
